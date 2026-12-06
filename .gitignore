@@ -1,0 +1,8 @@
+/Library/
+/Logs/
+/UserSettings/
+/Temp/
+/Obj/
+/.utmp/
+*.log
+*.pending.apk
